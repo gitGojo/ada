@@ -1,0 +1,5 @@
+set title "Selection sort"
+set xlabel "input"
+set ylabel "time"
+plot "data1.txt" with lines
+pause -1

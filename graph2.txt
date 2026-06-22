@@ -1,0 +1,5 @@
+set title "Merge Sort"
+set xlabel "input"
+set ylabel "time"
+plot "data2.txt" with lines
+pause -1
